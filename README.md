@@ -23,4 +23,4 @@ Completa los nombres de tres salidas y explica cómo comprobarlas.
 Interpretación: los IDs faltantes se revisan antes de renombrar muestras.
 
 ## Límites
-Datos sintéticos; el taller no permite hacer inferencias biológicas.
+Datos sintéticos; el taller no permite hacer inferencias biológicas. Cambio en guia a
